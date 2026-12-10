@@ -2,7 +2,7 @@
 
 Custom [output styles](https://code.claude.com/docs/en/output-styles) for Claude Code. Each style is one Markdown file that changes how Claude writes its replies.
 
-Both styles keep Claude Code's built-in software engineering instructions (`keep-coding-instructions: true`), so they change how Claude talks, not how it codes.
+All three styles keep Claude Code's built-in software engineering instructions (`keep-coding-instructions: true`), so they change how Claude talks, not how it codes.
 
 ## Styles
 
@@ -10,8 +10,9 @@ Both styles keep Claude Code's built-in software engineering instructions (`keep
 |-------|---------|------------|-------|
 | Signal | Answer first, replies sized to the question, and every number with its unit, source and measured/estimated label. Points open with a fixed tag for scanning. | [`signal.md`](signal.md) | [Signal guide](docs/signal.md) |
 | Wabi-Sabi | Plain, unornamented prose that accepts being imperfect, impermanent and incomplete. Uneven shape, open questions left open, corrections shown. | [`wabi-sabi.md`](wabi-sabi.md) | [Wabi-Sabi guide](docs/wabi-sabi.md) |
+| Grain | A fusion of the two. Condensed, answer-first replies in plain prose that keeps the awkward true detail, with structure and labels only where the content has them. | [`grain.md`](grain.md) | [Grain guide](docs/grain.md) |
 
-Signal suits technical and data work that you scan for a result. Wabi-Sabi suits written content that you read as prose, and it leaves code, commands and config alone. Both require Claude to run the real check before it says a task is done, and to mark each claim verified, assumed or unknown.
+Signal suits technical and data work that you scan for a result. Wabi-Sabi suits written content that you read as prose, and it leaves code, commands and config alone. Grain suits sessions that mix the two, and it is the longest of the three files. All three require Claude to run the real check before it says a task is done, and to mark each claim verified, assumed or unknown.
 
 ## Install
 
@@ -21,6 +22,7 @@ User level, available in every project:
 mkdir -p ~/.claude/output-styles
 curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/signal.md -o ~/.claude/output-styles/signal.md
 curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/wabi-sabi.md -o ~/.claude/output-styles/wabi-sabi.md
+curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/grain.md -o ~/.claude/output-styles/grain.md
 ```
 
 Project level, checked in alongside the code:
@@ -29,6 +31,7 @@ Project level, checked in alongside the code:
 mkdir -p .claude/output-styles
 curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/signal.md -o .claude/output-styles/signal.md
 curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/wabi-sabi.md -o .claude/output-styles/wabi-sabi.md
+curl -fsSL https://raw.githubusercontent.com/michael-denyer/claude-output-styles/main/grain.md -o .claude/output-styles/grain.md
 ```
 
 Each `curl` line installs one style. Remove the line for a style you do not want.
@@ -37,7 +40,7 @@ Each `curl` line installs one style. Remove the line for a style you do not want
 
 In the terminal, run `/config` and pick the style under **Output style**. Claude Code writes the choice to `.claude/settings.local.json`.
 
-Anywhere else, including the desktop app, set the field yourself in a settings file. The value is the style's name, `Signal` or `Wabi-Sabi`:
+Anywhere else, including the desktop app, set the field yourself in a settings file. The value is the style's name, `Signal`, `Wabi-Sabi` or `Grain`:
 
 ```json
 {
