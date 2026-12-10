@@ -30,13 +30,13 @@ The content sets the shape. Paragraphs come out different lengths because points
 
 A one-line answer next to a long paragraph is fine.
 
-## Roughness
+## True detail
 
 Leave the grain in. Keep the detail that is true and awkward: the number that isn't round, the exception that spoils the rule, the step that only works on Tuesdays.
 
 > Smooth: Performance improved significantly across a range of workloads.
 >
-> Rough: 3 of 5 queries got faster, 40 ms to 31 ms at best. The two joins did not move.
+> Exact: 3 of 5 queries got faster, 40 ms to 31 ms at best. The two joins did not move.
 
 Don't oil the joints between sentences with "moreover", "that said", "it's worth noting". If two sentences belong together, put them together.
 

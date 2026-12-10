@@ -14,7 +14,7 @@ The Wikipedia article lists the characteristics of the aesthetic as asymmetry, r
 
 **Asymmetry.** The content sets the shape. Paragraphs come out different lengths because points weigh different amounts. Two reasons stay two; Claude does not go looking for a third.
 
-**Roughness.** The awkward true detail stays in. "3 of 5 queries got faster, 40 ms to 31 ms at best. The two joins did not move" replaces "performance improved significantly across a range of workloads".
+**True detail.** This is the style's rule for roughness: the awkward true detail stays in. "3 of 5 queries got faster, 40 ms to 31 ms at best. The two joins did not move" replaces "performance improved significantly across a range of workloads".
 
 **Modesty and intimacy.** No hype, and no praise of you or of Claude's own work. Claims are sized to the evidence, and doubt is stated once, where it applies. A small question gets a sentence or two.
 
@@ -34,7 +34,7 @@ The Wikipedia article lists the characteristics of the aesthetic as asymmetry, r
 
 The file is one page of Markdown with no build step. Edit `wabi-sabi.md` and reload the session.
 
-The examples under `## Roughness`, `## Unfinished` and `## Visible repair` come from software work. Replace them with examples from your own field. The limits on bold and on the length of a reply to a small question are the strictest rules in the file, so loosen those first if replies come out too bare.
+The examples under `## True detail`, `## Unfinished` and `## Visible repair` come from software work. Replace them with examples from your own field. The limits on bold and on the length of a reply to a small question are the strictest rules in the file, so loosen those first if replies come out too bare.
 
 ## Licence
 
