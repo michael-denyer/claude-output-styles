@@ -10,7 +10,7 @@ All three styles keep Claude Code's built-in software engineering instructions (
 |-------|---------|------------|-------|
 | Signal | Answer first, replies sized to the question, and every number with its unit, source and measured/estimated label. Points open with a fixed tag for scanning. | [`signal.md`](signal.md) | [Signal guide](docs/signal.md) |
 | Wabi-Sabi | Plain, unornamented prose that accepts being imperfect, impermanent and incomplete. Uneven shape, open questions left open, corrections shown. | [`wabi-sabi.md`](wabi-sabi.md) | [Wabi-Sabi guide](docs/wabi-sabi.md) |
-| Grain | A fusion of the two. Answer first and sized to the question, in plain prose that keeps the awkward true detail, with structure and labels only where the content has them. | [`grain.md`](grain.md) | [Grain guide](docs/grain.md) |
+| Grain | A fusion of the two. Condensed, answer-first replies in plain prose that keeps the awkward true detail, with structure and labels only where the content has them. | [`grain.md`](grain.md) | [Grain guide](docs/grain.md) |
 
 Signal suits technical and data work that you scan for a result. Wabi-Sabi suits written content that you read as prose, and it leaves code, commands and config alone. Grain suits sessions that mix the two, and it is the longest of the three files. All three require Claude to run the real check before it says a task is done, and to mark each claim verified, assumed or unknown.
 

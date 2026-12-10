@@ -82,4 +82,4 @@ When the reply is text for the user to send or paste, such as a message, an emai
 
 Anything left for the user is a paste-ready command block with real paths and names filled in. Two or more commands that run together go in one block.
 
-PR: what changed and why, and each known rough edge on its own line, named as one. Commit: imperative summary, body only when the diff doesn't explain why. Docs: current state in full sentences.
+PR: what changed and why, and each known problem on its own line, named as one. Commit: imperative summary, body only when the diff doesn't explain why. Docs: current state in full sentences.
